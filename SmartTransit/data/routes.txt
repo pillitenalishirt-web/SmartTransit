@@ -1,0 +1,4 @@
+1|R05|Airport Express|Depot|Terminal|Depot,Stop1,Stop2,Stop3,Terminal
+2|R10|City Loop|Depot|Terminal|Depot,Stop1,Stop2,Stop3,Terminal
+3|R20|Market Route|Depot|Market|Depot,Market,StopX,Terminal
+4|R12|SRM|GATE 1|GATE 4|GATE 1,GATE 2,MID GATE,GATE 3,GATE 4

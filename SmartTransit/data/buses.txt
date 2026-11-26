@@ -1,0 +1,5 @@
+1|B101|D01|C01|At Depot|R05|Depot|0.00
+2|B102|D02|C02|At Depot|R05|Depot|0.00
+3|B103|D03|C03|At Depot|-|Depot|0.00
+4|B104|D04|C04|Maintenance|-|Garage|0.00
+5|B105|D05|C05|At Depot|R05|Depot|0.00
